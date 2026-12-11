@@ -3,10 +3,6 @@ session_start();
 
 $dataDir = __DIR__ . '/data';
 
-if (!is_dir($dataDir) && !mkdir($dataDir, 0755, true)) {
-    die('Не вдалося створити папку для даних.');
-}
-
 $usersFile = $dataDir . '/users.json';
 
 function readData($file)
